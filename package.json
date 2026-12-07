@@ -8,7 +8,7 @@
     "build": "vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "deploy": "surge ./dist hashir-react-counter-app"
+    "deploy": "npm run build && surge ./dist hashir-react-counter-app.surge.sh"
   },
   "dependencies": {
     "react": "^19.3.1",
